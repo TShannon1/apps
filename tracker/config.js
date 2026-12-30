@@ -1,7 +1,8 @@
-// TTS Job Tracker settings v2.1 · 2026-12-26
-// Paste your Supabase Project URL and "anon public" key below (Supabase > Project Settings > API).
-// The anon key is meant to be public: the database's own rules decide who sees what.
+// TTS Job Tracker settings v2.2 · 2026-12-30
+// Supabase project URL and publishable key (Supabase > Project Settings > API Keys).
+// The publishable key is meant to be public: the database's own rules decide who sees what.
+// Never put the secret key here.
 window.TTS_TRACKER_CONFIG = {
-  supabaseUrl: "PASTE_PROJECT_URL_HERE",
-  supabaseAnonKey: "PASTE_ANON_PUBLIC_KEY_HERE"
+  supabaseUrl: "https://qbutwwsfimwyzpbwontg.supabase.co",
+  supabaseAnonKey: "sb_publishable_ApWa3jo8V1wJ_nLMX0PsZw_DOXGiJsw"
 };
